@@ -4,7 +4,9 @@ Tradução em português brasileiro para **OregairuKan PC 0.1.2**, feito com **R
 
 ## Download e instalação
 
-1. Baixe [`OregairuKan-PTBR-0.1.2.zip`](release/OregairuKan-PTBR-0.1.2.zip) na pasta `release` deste repositório.
+[⬇️ **BAIXAR TRADUÇÃO PT-BR (ZIP)**](https://raw.githubusercontent.com/LucasL0S/OregairuKan-PTBR/main/release/OregairuKan-PTBR-0.1.2.zip)
+
+1. Clique no botão acima para baixar o instalador ZIP.
 2. Feche o jogo e extraia o ZIP na pasta principal de OregairuKan, ao lado de `OregairuKan.exe`.
 3. Abra `OregairuKan-PTBR.bat` para iniciar em português.
 
